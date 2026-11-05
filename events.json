@@ -1,21 +1,40 @@
 [
   {
-    "title": "NCA: For Master\u2019s Students -LinkedIn: Building Your Brand",
+    "title": "NCA/NAA International Student Mentor Circle with Lubna Pathan",
     "host": "Northwestern Career Advancement",
     "sector": "Speaker Series",
     "industry": "Advertising",
     "level": "Early Talent",
     "loc": "Online",
     "venue": "Online",
-    "date": "2026-11-04",
+    "date": "2026-11-18",
     "month": "NOV",
-    "day": "04",
+    "day": "18",
+    "time": "6:00 PM",
+    "free": true,
+    "price": null,
+    "tags": [
+      "Student"
+    ],
+    "source_url": "https://northwestern.joinhandshake.com/edu/events/2055862"
+  },
+  {
+    "title": "NCA: Considering Disclosing a Disability to Employers",
+    "host": "Northwestern Career Advancement",
+    "sector": "Speaker Series",
+    "industry": "Advertising",
+    "level": "Early Talent",
+    "loc": "Online",
+    "venue": "Online",
+    "date": "2026-11-11",
+    "month": "NOV",
+    "day": "11",
     "time": "12:00 PM",
     "free": true,
     "price": null,
     "tags": [
-      "Graduate Students"
+      "Student"
     ],
-    "source_url": "https://northwestern.joinhandshake.com/edu/events/2036090"
+    "source_url": "https://northwestern.joinhandshake.com/edu/events/2056510"
   }
 ]
