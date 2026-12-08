@@ -1,5 +1,81 @@
 [
   {
+    "title": "NCA: Law School Application Workshop (Virtual)",
+    "host": "Northwestern Career Advancement",
+    "sector": "Workshop",
+    "industry": "Advertising",
+    "level": "Early Talent",
+    "loc": "Online",
+    "venue": "Online",
+    "date": "2027-02-03",
+    "month": "FEB",
+    "day": "03",
+    "time": "5:00 PM",
+    "free": true,
+    "price": null,
+    "tags": [
+      "Student"
+    ],
+    "source_url": "https://northwestern.joinhandshake.com/edu/events/2065057"
+  },
+  {
+    "title": "NCA: Career Exploration Series - Government 101",
+    "host": "Northwestern Career Advancement",
+    "sector": "Speaker Series",
+    "industry": "Advertising",
+    "level": "Early Talent",
+    "loc": "Online",
+    "venue": "Online",
+    "date": "2027-01-14",
+    "month": "JAN",
+    "day": "14",
+    "time": "12:00 PM",
+    "free": true,
+    "price": null,
+    "tags": [
+      "Student"
+    ],
+    "source_url": "https://northwestern.joinhandshake.com/edu/events/2073564"
+  },
+  {
+    "title": "NCA: Career Exploration Series - Business of Healthcare 101",
+    "host": "Northwestern Career Advancement",
+    "sector": "Speaker Series",
+    "industry": "Advertising",
+    "level": "Early Talent",
+    "loc": "Online",
+    "venue": "Online",
+    "date": "2027-01-13",
+    "month": "JAN",
+    "day": "13",
+    "time": "12:00 PM",
+    "free": true,
+    "price": null,
+    "tags": [
+      "Student"
+    ],
+    "source_url": "https://northwestern.joinhandshake.com/edu/events/2071606"
+  },
+  {
+    "title": "NCA: Career Exploration Series Data Science 101",
+    "host": "Northwestern Career Advancement",
+    "sector": "Speaker Series",
+    "industry": "Research/Analytics",
+    "level": "Early Talent",
+    "loc": "Online",
+    "venue": "Online",
+    "date": "2027-01-12",
+    "month": "JAN",
+    "day": "12",
+    "time": "12:00 PM",
+    "free": true,
+    "price": null,
+    "tags": [
+      "Student"
+    ],
+    "source_url": "https://northwestern.joinhandshake.com/edu/events/2074730"
+  },
+  {
     "title": "NCA: Prelaw Overview & Resource Fair",
     "host": "Northwestern Career Advancement",
     "sector": "Career Fair",
