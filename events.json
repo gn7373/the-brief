@@ -19,6 +19,25 @@
     "source_url": "https://northwestern.joinhandshake.com/edu/events/2065057"
   },
   {
+    "title": "NCA: Career Exploration Series - Nonprofit 101",
+    "host": "Northwestern Career Advancement",
+    "sector": "Speaker Series",
+    "industry": "Advertising",
+    "level": "Early Talent",
+    "loc": "Online",
+    "venue": "Online",
+    "date": "2027-01-22",
+    "month": "JAN",
+    "day": "22",
+    "time": "12:00 PM",
+    "free": true,
+    "price": null,
+    "tags": [
+      "Student"
+    ],
+    "source_url": "https://northwestern.joinhandshake.com/edu/events/2077056"
+  },
+  {
     "title": "NCA: Career Exploration Series Policy 101",
     "host": "Northwestern Career Advancement",
     "sector": "Speaker Series",
@@ -36,6 +55,25 @@
       "Student"
     ],
     "source_url": "https://northwestern.joinhandshake.com/edu/events/2075453"
+  },
+  {
+    "title": "NCA: Career Exploration Series - Finance 101",
+    "host": "Northwestern Career Advancement",
+    "sector": "Speaker Series",
+    "industry": "Advertising",
+    "level": "Early Talent",
+    "loc": "Online",
+    "venue": "Online",
+    "date": "2027-01-14",
+    "month": "JAN",
+    "day": "14",
+    "time": "12:00 PM",
+    "free": true,
+    "price": null,
+    "tags": [
+      "Student"
+    ],
+    "source_url": "https://northwestern.joinhandshake.com/edu/events/2077512"
   },
   {
     "title": "NCA: Career Exploration Series - Government 101",
@@ -74,6 +112,25 @@
       "Student"
     ],
     "source_url": "https://northwestern.joinhandshake.com/edu/events/2071606"
+  },
+  {
+    "title": "NCA Career Exploration Series- Tech 101",
+    "host": "Northwestern Career Advancement",
+    "sector": "Speaker Series",
+    "industry": "Tech",
+    "level": "Early Talent",
+    "loc": "Online",
+    "venue": "Online",
+    "date": "2027-01-13",
+    "month": "JAN",
+    "day": "13",
+    "time": "12:00 PM",
+    "free": true,
+    "price": null,
+    "tags": [
+      "Student"
+    ],
+    "source_url": "https://northwestern.joinhandshake.com/edu/events/2077496"
   },
   {
     "title": "NCA: Career Exploration Series Data Science 101",
